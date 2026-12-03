@@ -1,58 +1,25 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/iSyncPlus/main/assets/isyncplus-banner.svg" alt="iSyncPlus — interfaces in motion">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=91C9BA&center=true&vCenter=true&width=850&lines=Creative+developer+%C2%B7+UI+engineer;I+turn+rough+ideas+into+polished+products;Design+systems+%C3%97+motion+%C3%97+reliable+engineering;Building+interfaces+that+feel+as+good+as+they+work)](https://git.io/typing-svg)
+<img width="100%" src="./assets/isyncplus-banner.svg" alt="Ebube Ezedimbu — design-minded software engineer">
 
 <br>
 
-**`Design-minded engineer · Full-stack builder · Motion enthusiast`**
-
-<p>
-  <a href="https://isyncplus.vercel.app"><img src="https://img.shields.io/badge/Portfolio-101819?style=for-the-badge&logo=vercel&logoColor=91c9ba" alt="Portfolio"></a>
-  <a href="https://github.com/ISyncPlus"><img src="https://img.shields.io/badge/GitHub-101819?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/ebube-ezedimbu/"><img src="https://img.shields.io/badge/LinkedIn-91c9ba?style=for-the-badge&logo=linkedin&logoColor=101819" alt="LinkedIn"></a>
-  <a href="mailto:eezedimbu@gmail.com"><img src="https://img.shields.io/badge/Email-e8b86d?style=for-the-badge&logo=gmail&logoColor=101819" alt="Email"></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=ISyncPlus&label=PROFILE+VIEWS&color=91c9ba&style=flat-square" alt="Profile views">
+[Portfolio](https://isyncplus.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ebube-ezedimbu/) &nbsp; · &nbsp; [Email](mailto:eezedimbu@gmail.com)
 
 </div>
 
----
+## ✦ About
 
-## ✦ Hello, I'm Ebube
+I build web and mobile products with a focus on thoughtful interfaces, purposeful motion, and the engineering behind them. From the first sketch to deployment, I enjoy making the experience feel as good as it works.
 
-I build web and mobile products that feel as good as they function. My work sits at the intersection of **product design, frontend craft, backend thinking, and expressive motion**.
-
-I enjoy taking an idea from a rough sketch to a polished, working experience: shaping the interface, designing the system underneath it, and adding the small details that make people want to keep using it.
-
-> **Design-minded. Engineering-driven. Always looking for the next delightful interaction.**
+**Software engineer · B.Sc. Computer Science · Full-stack builder**
 
 <table>
-<tr>
-<td valign="top" width="33%">
-
-### ✦ Product experiences
-
-Responsive products, landing pages, dashboards, and mobile interfaces with a clear visual language.
-
-</td>
-<td valign="top" width="33%">
-
-### ◌ Motion & interaction
-
-Type, transitions, scroll choreography, hover states, and purposeful micro-interactions that communicate.
-
-</td>
-<td valign="top" width="34%">
-
-### ⚙ Systems that hold up
-
-APIs, authentication, data models, search, and production-ready architecture behind the polish.
-
-</td>
-</tr>
+  <tr>
+    <td width="33%" valign="top"><strong>✦ Product</strong><br>Web apps, mobile experiences, dashboards and design systems.</td>
+    <td width="33%" valign="top"><strong>◌ Interaction</strong><br>Motion, typography, 3D and meaningful micro-interactions.</td>
+    <td width="34%" valign="top"><strong>⌘ Engineering</strong><br>APIs, data models, real-time systems and performance.</td>
+  </tr>
 </table>
 
 ## ✺ Selected work
@@ -60,13 +27,13 @@ APIs, authentication, data models, search, and production-ready architecture beh
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.lodemark.ai/"><img width="100%" height="auto" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/lodemark.jpg" alt="Lodemark project preview"></a>
+      <a href="https://www.lodemark.ai/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/lodemark.jpg" alt="Lodemark project preview"></a>
       <h3><a href="https://www.lodemark.ai/">Lodemark ↗</a></h3>
       <p><strong>Client website</strong><br>A confident digital front door for a managed cloud infrastructure and DevOps partner.</p>
       <sub>Web design · Frontend · Client work</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://under-story-pi.vercel.app/"><img width="100%" height="auto" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/understory.png" alt="UnderStory project preview"></a>
+      <a href="https://under-story-pi.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/understory.png" alt="UnderStory project preview"></a>
       <h3><a href="https://under-story-pi.vercel.app/">UnderStory ↗</a></h3>
       <p><strong>Dependency intelligence</strong><br>Trace the shortest path from an application to vulnerable code it did not write.</p>
       <sub>Next.js · TypeScript · CognoDB · openCypher</sub>
@@ -74,13 +41,13 @@ APIs, authentication, data models, search, and production-ready architecture beh
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://axiom-ai-ten.vercel.app/"><img width="100%" height="auto" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/axiom.jpg" alt="Axiom AI project preview"></a>
+      <a href="https://axiom-ai-ten.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/axiom.jpg" alt="Axiom AI project preview"></a>
       <h3><a href="https://axiom-ai-ten.vercel.app/">Axiom AI ↗</a></h3>
       <p><strong>AI SaaS landing page</strong><br>A premium marketing experience for an AI operating system concept.</p>
       <sub>Next.js · React · TypeScript · Tailwind CSS · Motion</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://provenance-imvs.vercel.app/"><img width="100%" height="auto" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/provenance.jpg" alt="Provenance project preview"></a>
+      <a href="https://provenance-imvs.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/provenance.jpg" alt="Provenance project preview"></a>
       <h3><a href="https://provenance-imvs.vercel.app/">Provenance ↗</a></h3>
       <p><strong>Image verification</strong><br>A metadata and verification system for practical coursework and fieldwork.</p>
       <sub>Next.js · TypeScript · exifr · Better Auth · Motion</sub>
@@ -88,13 +55,13 @@ APIs, authentication, data models, search, and production-ready architecture beh
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hydra-plum-eight.vercel.app/"><img width="100%" height="auto" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/hydra.jpg" alt="Hydra VR project preview"></a>
+      <a href="https://hydra-plum-eight.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/hydra.jpg" alt="Hydra VR project preview"></a>
       <h3><a href="https://hydra-plum-eight.vercel.app/">Hydra VR ↗</a></h3>
       <p><strong>Immersive landing page</strong><br>A responsive concept introducing a virtual-reality experience.</p>
       <sub>React · TypeScript · Tailwind CSS · Vite</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://arise-airs.vercel.app/"><img width="100%" height="auto" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/arise.png" alt="ARISE project preview"></a>
+      <a href="https://arise-airs.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/arise.png" alt="ARISE project preview"></a>
       <h3><a href="https://arise-airs.vercel.app/">ARISE ↗</a></h3>
       <p><strong>Immersive aviation experience</strong><br>An editorial landing page for a fictional private aviation house.</p>
       <sub>React · TypeScript · Three.js · Tailwind CSS · Vite</sub>
@@ -108,78 +75,56 @@ APIs, authentication, data models, search, and production-ready architecture beh
 
 ## ⚡ The toolkit
 
-<p align="center">
-  <img width="100%" height="auto" src="https://skillicons.dev/icons?i=nextjs,react,typescript,tailwind,framer,flutter,nodejs,express,postgres,prisma,python,git,github,vercel&perline=7" alt="Technology stack">
-</p>
-
-<p align="center">
-  <img height="28" src="https://img.shields.io/badge/Next.js-101819?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js">
-  <img height="28" src="https://img.shields.io/badge/React-101819?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img height="28" src="https://img.shields.io/badge/TypeScript-101819?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img height="28" src="https://img.shields.io/badge/Framer_Motion-101819?style=for-the-badge&logo=framer&logoColor=BB85FF" alt="Framer Motion">
-  <img height="28" src="https://img.shields.io/badge/Flutter-101819?style=for-the-badge&logo=flutter&logoColor=54C5F8" alt="Flutter">
-</p>
-
-<details>
-<summary><strong>More about my toolkit</strong></summary>
-
-<br>
-
-**Frontend & mobile** — React, Next.js, TypeScript, JavaScript, Flutter, React Native, Tailwind CSS, HTML, and CSS.
-
-**Backend & data** — Node.js, Express, PostgreSQL, MongoDB, Prisma, Supabase, REST APIs, JWT, and graph-powered systems.
-
-**Languages & tools** — Python, C#, Git, GitHub, VS Code, Postman, Chrome DevTools, Vercel, and SEO writing.
-
-</details>
+<table>
+  <tr>
+    <td width="22%"><strong>Frontend</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind&amp;theme=dark" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS"><br><sub>Next.js · React · TypeScript · JavaScript · Tailwind CSS</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Mobile</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=react,flutter&amp;theme=dark" alt="React Native and Flutter"><br><sub>React Native · Expo · Flutter</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; data</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma,supabase&amp;theme=dark" alt="Node.js, Express, PostgreSQL, MongoDB, Prisma, Supabase"><br><sub>Node.js · Express · PostgreSQL · MongoDB · Prisma · Supabase</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Design &amp; motion</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=figma,threejs&amp;theme=dark" alt="Figma and Three.js"> <img height="36" src="./assets/motion.svg" alt="Framer Motion"><br><sub>Figma · Three.js · Framer Motion</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Languages &amp; tools</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=py,cs,git,github,vscode,vercel&amp;theme=dark" alt="Python, C sharp, Git, GitHub, VS Code, Vercel"><br><sub>Python · C# · Git · GitHub · VS Code · Vercel</sub></td>
+  </tr>
+</table>
 
 ## ◈ GitHub in motion
 
 <div align="center">
-  <a href="https://github.com/ISyncPlus?tab=overview"><img width="58%" height="auto" src="./assets/github-stats.svg" alt="GitHub contribution summary"></a>
-  <a href="https://github.com/ISyncPlus?tab=repositories"><img width="40%" height="auto" src="./assets/top-languages.svg" alt="Top languages"></a>
+  <a href="https://github.com/ISyncPlus?tab=overview"><img width="100%" src="./assets/github-stats.svg" alt="Total visible GitHub contributions, current streak and longest streak"></a>
+  <br>
+  <a href="https://github.com/ISyncPlus?tab=overview"><img width="100%" src="./assets/activity-graph.svg" alt="GitHub contribution calendar for the past 365 days"></a>
+  <br>
+  <a href="https://github.com/ISyncPlus?tab=repositories"><img width="100%" src="./assets/top-languages.svg" alt="Language distribution across public, owned, non-fork repositories"></a>
 </div>
 
-<br>
-
-<div align="center">
-  <img width="100%" height="auto" src="./assets/streak-stats.svg" alt="GitHub contribution streak">
-</div>
-
-<br>
-
-<div align="center">
-  <img width="100%" height="auto" src="./assets/activity-graph.svg" alt="GitHub activity graph">
-</div>
+<sub>Generated from GitHub data every six hours. Contributions reflect the data visible to the updater; languages are based on repository code bytes, not time spent coding.</sub>
 
 ## ⌁ Currently
 
-- Building products that combine **strong visual direction with solid engineering**
-- Exploring better ways to model and explain **complex relationships in data**
-- Experimenting with **motion, 3D, and interaction design**
-- Open to thoughtful collaborations, freelance work, and interesting problems
+- Building web and mobile products with strong visual direction and solid engineering.
+- Exploring offline-first architecture, real-time systems and complex relationships in data.
+- Experimenting with motion, 3D and interaction design.
+- Open to remote opportunities, freelance work and collaborations.
 
-## ↗ Find me online
-
-<div align="center">
-  <a href="https://isyncplus.vercel.app"><img src="https://img.shields.io/badge/Portfolio-isyncplus.vercel.app-101819?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://github.com/ISyncPlus"><img src="https://img.shields.io/badge/GitHub-ISyncPlus-101819?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/ebube-ezedimbu/"><img src="https://img.shields.io/badge/LinkedIn-Ebube_Ezedimbu-91c9ba?style=for-the-badge&logo=linkedin&logoColor=101819" alt="LinkedIn"></a>
-  <a href="mailto:eezedimbu@gmail.com"><img src="https://img.shields.io/badge/Email-eezedimbu%40gmail.com-e8b86d?style=for-the-badge&logo=gmail&logoColor=101819" alt="Email"></a>
-</div>
-
-<br>
+---
 
 <div align="center">
 
-### Have something in mind?
+**Good design. Solid engineering. Meaningful products.**
 
-**[Let’s make it matter →](https://isyncplus.vercel.app/contact)**
+[Have something in mind? Let's talk ↗](https://isyncplus.vercel.app/contact)
 
-<br>
-
-<sub>Built with curiosity, care, and a little bit of motion by iSyncPlus.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e8b86d,50:91c9ba,100:101819&height=120&section=footer&animation=fadeIn" alt="iSyncPlus animated footer">
+<sub>Built with curiosity and care by iSyncPlus.</sub>
 
 </div>
