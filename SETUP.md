@@ -1,6 +1,8 @@
 # Profile setup and maintenance
 
-This repository is the profile README for `ISyncPlus`. Copy the contents of this folder (including the hidden `.github` directory) into the existing local clone and commit to its default `main` branch. Do not replace the existing `.git` directory. Delete the obsolete `assets/streak-stats.svg` from your existing clone (it is now merged into `github-stats.svg`).
+This repository is the profile README for `ISyncPlus`. The README uses the public [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) service for its contribution and streak image; it does not require the workflow below. The service and GitHub's image cache may delay updates, and the public service's availability is outside this repository's control.
+
+The existing workflow below generates optional self-hosted cards in `assets/`; they are not currently embedded in the README.
 
 ## First refresh
 

@@ -121,7 +121,8 @@ def rect(x,y,w,h,fill,r=0,extra=''):
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" {extra}/>'
 def line(x1,y1,x2,y2): return f'<path d="M{x1} {y1}L{x2} {y2}" stroke="{BORDER}"/>'
 def card(height,title,desc,body):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}" role="img" aria-labelledby="title desc">\n<title id="title">{esc(title)}</title><desc id="desc">{esc(desc)}</desc>\n{rect(1,1,958,height-2,BG,14,f"stroke=\"{BORDER}\"")}\n{body}\n</svg>\n'
+    background = rect(1,1,958,height-2,BG,14,'stroke="' + BORDER + '"')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}" role="img" aria-labelledby="title desc">\n<title id="title">{esc(title)}</title><desc id="desc">{esc(desc)}</desc>\n{background}\n{body}\n</svg>\n'
 
 
 def short_date(d): return f'{d:%b} {d.day}, {d.year}'
