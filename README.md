@@ -1,65 +1,130 @@
-# 👋 Hello, I'm Ebube Ezedimbu
+<div align="center">
 
-### Software engineer building web and mobile experiences
+<img width="100%" src="./assets/isyncplus-banner.svg" alt="Ebube Ezedimbu — design-minded software engineer">
 
-- 🌱 I enjoy building thoughtful interfaces, purposeful motion, and the systems behind them.
-- 🔭 I'm exploring offline-first architecture, real-time systems, and data relationships.
-- 🎨 I like working with design systems, 3D, and interaction design.
-- 💼 I'm open to remote opportunities, freelance work, and collaborations.
-- 🌐 Explore my [portfolio](https://isyncplus.vercel.app) or connect on [LinkedIn](https://www.linkedin.com/in/ebube-ezedimbu/).
-- 📫 Reach me at [eezedimbu@gmail.com](mailto:eezedimbu@gmail.com).
+<br>
 
-## Favorite Tech
+[Portfolio](https://isyncplus.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ebube-ezedimbu/) &nbsp; · &nbsp; [Email](mailto:eezedimbu@gmail.com)
 
-> Tools, languages, and other things I like to work with.
+</div>
+
+## ✦ About
+
+I build web and mobile products with a focus on thoughtful interfaces, purposeful motion, and the engineering behind them. From the first sketch to deployment, I enjoy making the experience feel as good as it works.
+
+**Software engineer · B.Sc. Computer Science · Full-stack builder**
 
 <table>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js"><br>Next.js</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"><br>React</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"><br>TypeScript</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"><br>JavaScript</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS"><br>Tailwind</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter"><br>Flutter</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js"><br>Node.js</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express"><br>Express</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"><br>PostgreSQL</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB"><br>MongoDB</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma"><br>Prisma</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"><br>Supabase</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma"><br>Figma</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=threejs" width="48" height="48" alt="Three.js"><br>Three.js</td>
-    <td align="center"><img src="./assets/motion.svg" width="48" height="48" alt="Motion"><br>Motion</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python"><br>Python</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C sharp"><br>C#</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"><br>Git</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"><br>GitHub</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code"><br>VS Code</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel"><br>Vercel</td>
+    <td width="33%" valign="top"><strong>✦ Product</strong><br>Web apps, mobile experiences, dashboards and design systems.</td>
+    <td width="33%" valign="top"><strong>◌ Interaction</strong><br>Motion, typography, 3D and meaningful micro-interactions.</td>
+    <td width="34%" valign="top"><strong>⌘ Engineering</strong><br>APIs, data models, real-time systems and performance.</td>
   </tr>
 </table>
 
-Also working with React Native and Expo.
+## ✺ Selected work
 
-## Selected Work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.lodemark.ai/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/lodemark.jpg" alt="Lodemark project preview"></a>
+      <h3><a href="https://www.lodemark.ai/">Lodemark ↗</a></h3>
+      <p><strong>Client website</strong><br>A confident digital front door for a managed cloud infrastructure and DevOps partner.</p>
+      <sub>Web design · Frontend · Client work</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://under-story-pi.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/understory.png" alt="UnderStory project preview"></a>
+      <h3><a href="https://under-story-pi.vercel.app/">UnderStory ↗</a></h3>
+      <p><strong>Dependency intelligence</strong><br>Trace the shortest path from an application to vulnerable code it did not write.</p>
+      <sub>Next.js · TypeScript · CognoDB · openCypher</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://axiom-ai-ten.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/axiom.jpg" alt="Axiom AI project preview"></a>
+      <h3><a href="https://axiom-ai-ten.vercel.app/">Axiom AI ↗</a></h3>
+      <p><strong>AI SaaS landing page</strong><br>A premium marketing experience for an AI operating system concept.</p>
+      <sub>Next.js · React · TypeScript · Tailwind CSS · Motion</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://provenance-imvs.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/provenance.jpg" alt="Provenance project preview"></a>
+      <h3><a href="https://provenance-imvs.vercel.app/">Provenance ↗</a></h3>
+      <p><strong>Image verification</strong><br>A metadata and verification system for practical coursework and fieldwork.</p>
+      <sub>Next.js · TypeScript · exifr · Better Auth · Motion</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hydra-plum-eight.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/hydra.jpg" alt="Hydra VR project preview"></a>
+      <h3><a href="https://hydra-plum-eight.vercel.app/">Hydra VR ↗</a></h3>
+      <p><strong>Immersive landing page</strong><br>A responsive concept introducing a virtual-reality experience.</p>
+      <sub>React · TypeScript · Tailwind CSS · Vite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://arise-airs.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/ISyncPlus/My_Portfolio/main/public/previews/arise.png" alt="ARISE project preview"></a>
+      <h3><a href="https://arise-airs.vercel.app/">ARISE ↗</a></h3>
+      <p><strong>Immersive aviation experience</strong><br>An editorial landing page for a fictional private aviation house.</p>
+      <sub>React · TypeScript · Three.js · Tailwind CSS · Vite</sub>
+    </td>
+  </tr>
+</table>
 
-- [Lodemark](https://www.lodemark.ai/) — a website for a cloud infrastructure and DevOps partner.
-- [UnderStory](https://under-story-pi.vercel.app/) — dependency intelligence for tracing vulnerable code.
-- [Axiom AI](https://axiom-ai-ten.vercel.app/) — a landing page for an AI operating system concept.
-- [Provenance](https://provenance-imvs.vercel.app/) — an image metadata and verification system.
-- [Hydra VR](https://hydra-plum-eight.vercel.app/) — a responsive virtual-reality landing page.
-- [ARISE](https://arise-airs.vercel.app/) — an editorial experience for a fictional private aviation house.
+<p align="center">
+  <a href="https://isyncplus.vercel.app/work"><strong>See all project details →</strong></a>
+</p>
 
-[See all project details →](https://isyncplus.vercel.app/work)
+## ⚡ The toolkit
 
-## GitHub Activity
+<table>
+  <tr>
+    <td width="22%"><strong>Frontend</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind&amp;theme=dark" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS"><br><sub>Next.js · React · TypeScript · JavaScript · Tailwind CSS</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Mobile</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=react,flutter&amp;theme=dark" alt="React Native and Flutter"><br><sub>React Native · Expo · Flutter</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; data</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma,supabase&amp;theme=dark" alt="Node.js, Express, PostgreSQL, MongoDB, Prisma, Supabase"><br><sub>Node.js · Express · PostgreSQL · MongoDB · Prisma · Supabase</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Design &amp; motion</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=figma,threejs&amp;theme=dark" alt="Figma and Three.js"> <img height="36" src="./assets/motion.svg" alt="Framer Motion"><br><sub>Figma · Three.js · Framer Motion</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Languages &amp; tools</strong></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=py,cs,git,github,vscode,vercel&amp;theme=dark" alt="Python, C sharp, Git, GitHub, VS Code, Vercel"><br><sub>Python · C# · Git · GitHub · VS Code · Vercel</sub></td>
+  </tr>
+</table>
 
-> Contribution history and streaks, updated from GitHub.
+## ◈ GitHub in motion
 
-<a href="https://github.com/ISyncPlus?tab=overview"><img src="https://streak-stats.demolab.com/?user=ISyncPlus&amp;theme=github-dark-blue&amp;hide_border=true&amp;timezone=Africa%2FLagos" alt="GitHub contributions, current streak, and longest streak"></a>
+<div align="center">
+  <a href="https://github.com/ISyncPlus?tab=overview"><img width="100%" src="./assets/github-stats.svg" alt="Total visible GitHub contributions, current streak and longest streak"></a>
+  <br>
+  <a href="https://github.com/ISyncPlus?tab=overview"><img width="100%" src="./assets/activity-graph.svg" alt="GitHub contribution calendar for the past 365 days"></a>
+  <br>
+  <a href="https://github.com/ISyncPlus?tab=repositories"><img width="100%" src="./assets/top-languages.svg" alt="Language distribution across public, owned, non-fork repositories"></a>
+</div>
+
+<sub>Generated from GitHub data every six hours. Contributions reflect the data visible to the updater; languages are based on repository code bytes, not time spent coding.</sub>
+
+## ⌁ Currently
+
+- Building web and mobile products with strong visual direction and solid engineering.
+- Exploring offline-first architecture, real-time systems and complex relationships in data.
+- Experimenting with motion, 3D and interaction design.
+- Open to remote opportunities, freelance work and collaborations.
+
+---
+
+<div align="center">
+
+**Good design. Solid engineering. Meaningful products.**
+
+[Have something in mind? Let's talk ↗](https://isyncplus.vercel.app/contact)
+
+<sub>Built with curiosity and care by iSyncPlus.</sub>
+
+</div>
