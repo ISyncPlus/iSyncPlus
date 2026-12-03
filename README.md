@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://isyncplus.vercel.app" title="Portfolio"><img src="https://isyncplus.vercel.app/favicon.ico" width="28" height="28" alt="Portfolio"></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ebube-ezedimbu/" title="LinkedIn"><img src="https://cdn.simpleicons.org/LinkedIn/0A66C2" width="28" height="28" alt="LinkedIn"></a> &nbsp; · &nbsp; <a href="mailto:eezedimbu@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/Gmail/EA4335" width="28" height="28" alt="Gmail"></a>
+<a href="https://isyncplus.vercel.app" title="Portfolio"><img src="./assets/portfolio-icon.svg" width="28" height="28" alt="Portfolio"></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ebube-ezedimbu/" title="LinkedIn"><img src="./assets/linkedin-icon.svg" width="28" height="28" alt="LinkedIn"></a> &nbsp; · &nbsp; <a href="mailto:eezedimbu@gmail.com" title="Email"><img src="./assets/gmail-icon.svg" width="28" height="28" alt="Gmail"></a>
 
 </div>
 
